@@ -1,0 +1,11 @@
+taxon,C1,C3a,C3b,C3c,C4b,C4c,C4d,C4e,C4f,C4g,C5,C6
+A_ringens,0,0,1,0,0,0,1,0,0,0,0,1
+A_grandiflora,0,?,?,?,0,0,0,1,0,0,0,?
+A_cordiflora,0,0,0,1,?,?,?,?,?,?,0,0
+A_macrophylla,0,?,?,?,0,0,0,0,1,0,?,?
+A_clematitis,1,?,?,?,0,0,0,0,0,1,1,?
+A_hyperxantha,0,0,0,1,0,1,0,0,0,0,1,0
+A_pulvinata,0,1,0,0,1,0,0,0,0,0,0,1
+A_baiseensis,0,0,0,1,0,1,0,0,0,0,0,0
+Saruma_henryi,1,-,-,-,-,-,-,-,-,-,1,-
+Asarum_caudatum,1,-,-,-,-,-,-,-,-,-,0,-

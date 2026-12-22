@@ -1,0 +1,9 @@
+Matriz: data/morfologia/taller6_binaria.csv
+Longitud mínima (L): 13
+Árboles más parsimoniosos: 525
+IC = 0.92   IR = 0.86
+Grupos en al menos el 50 % de los árboles (raíz: Asarum_caudatum):
+  100.0 %  A_ringens, A_grandiflora, A_cordiflora, A_macrophylla, A_hyperxantha, A_pulvinata, A_baiseensis
+  100.0 %  A_clematitis, Saruma_henryi
+   60.0 %  A_hyperxantha, A_baiseensis
+   60.0 %  A_cordiflora, A_hyperxantha, A_baiseensis

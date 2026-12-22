@@ -1,0 +1,8 @@
+name: aristolochia-matk
+channels: [conda-forge, bioconda]
+dependencies:
+  - python>=3.10
+  - mafft=7.525
+  - iqtree=2.0.7
+  - biopython
+  - matplotlib-base

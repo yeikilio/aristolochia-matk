@@ -1,0 +1,7 @@
+Matriz: data/morfologia/taller4_multiestado.csv
+Longitud mínima (L): 13
+Árboles más parsimoniosos: 894
+IC = 0.77   IR = 0.70
+Grupos en al menos el 50 % de los árboles (raíz: Asarum_caudatum):
+  100.0 %  A_hondurensis, A_longlinensis, A_hyperxantha, A_zhuhaiensis, A_tongbiguanensis, A_pulvinata, A_ferox, A_baiseensis
+   76.5 %  A_tongbiguanensis, A_ferox
