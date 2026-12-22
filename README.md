@@ -76,4 +76,4 @@ python scripts/figura_arbol.py
 
 ## Uso de inteligencia artificial
 
-En los talleres se usaron Claude, Gemini y LeapSpace para buscar literatura, corregir ortografía, dar formato a citas y generar figuras, entre ellas la línea de tiempo y los árboles de parsimonia. Claude Code organizó este repositorio, redactó los resúmenes a partir de los talleres, escribió los scripts y repitió los análisis.
+En los talleres se usaron Claude, Gemini y LeapSpace para buscar literatura, corregir ortografía, dar formato a citas y generar figuras, entre ellas la línea de tiempo y los árboles de parsimonia. Claude Code organizó este repositorio, redactó los resúmenes a partir de los talleres, escribió los scripts y repitió los análisis para verificar la certeza de estos.
